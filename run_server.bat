@@ -1,7 +1,7 @@
 @echo off
 setlocal
 
-set "jar=oewn-server-3.0.2-uber.jar"
+set "jar=oewn-server-3.1.0-uber.jar"
 
 if not exist "%jar%" (
     echo Non existing uber jar 1>&2
