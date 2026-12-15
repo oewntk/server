@@ -59,7 +59,7 @@ case "$from" in
                 ;&
 
        upload) echo -e "${bY}${K}upload${Z}"
-                gh release upload "${RELEASE_NAME}" ${assets}
+                gh release upload "${RELEASE_NAME}" "${assets}"
                 ;&
                 
        list) echo -e "${bY}${K}list${Z}"
@@ -75,9 +75,9 @@ case "$from" in
                 
        flush) echo -e "${bY}${K}end${Z}"
                 for a in ${assets}; do
-                  an=$(basename ${a})
+                  an=$(basename "${a}")
                   echo "delete ${an}"
-                  gh release delete-asset "${RELEASE_NAME}" ${an}
+                  gh release delete-asset "${RELEASE_NAME}" "${an}"
                 done
                 ;;
 
