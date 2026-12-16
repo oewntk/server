@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# set -e
+# set -Eeo pipefail
 
 source define_colors.sh
 source _confirm.sh
